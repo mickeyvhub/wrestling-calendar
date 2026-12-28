@@ -1,0 +1,192 @@
+[
+ {
+  "uid": "raw-20261228",
+  "feed": "raw",
+  "title": "WWE Raw (early start)",
+  "start": "2026-12-28T19:00",
+  "tz": "America/New_York",
+  "hours": 3.0,
+  "location": "Benchmark International Arena, Tampa, FL",
+  "notes": "Starts an hour earlier than usual. UK: Netflix, live."
+ },
+ {
+  "uid": "raw-weekly",
+  "feed": "raw",
+  "title": "WWE Raw",
+  "start": "2027-01-04T20:00",
+  "tz": "America/New_York",
+  "hours": 3.0,
+  "weekly": true,
+  "skip": [],
+  "notes": "Usual weekly slot. Specials can move it. 8pm ET Mondays. End time approximate. UK: Netflix, live."
+ },
+ {
+  "uid": "smackdown-weekly",
+  "feed": "smackdown",
+  "title": "WWE SmackDown",
+  "start": "2027-01-01T20:00",
+  "tz": "America/New_York",
+  "hours": 3.0,
+  "weekly": true,
+  "skip": [],
+  "notes": "Usual weekly slot. Specials can move it. 8pm ET Fridays. UK: Netflix, live."
+ },
+ {
+  "uid": "nxt-weekly",
+  "feed": "nxt",
+  "title": "WWE NXT",
+  "start": "2026-12-29T20:00",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "weekly": true,
+  "skip": [],
+  "notes": "Usual weekly slot. Specials can move it. 8pm ET Tuesdays. UK: Netflix, live."
+ },
+ {
+  "uid": "dynamite-20270101",
+  "feed": "dynamite",
+  "title": "AEW Dynamite: New Year's Smash (special time)",
+  "start": "2027-01-01T15:45",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "location": "Gateway Center Arena, College Park, GA",
+  "notes": "3:45pm ET special start; follows college football, so it may slip. UK: MyAEW live; Dynamite and Collision also on ITV4/ITVX on delay."
+ },
+ {
+  "uid": "dynamite-weekly",
+  "feed": "dynamite",
+  "title": "AEW Dynamite",
+  "start": "2027-01-06T20:00",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "weekly": true,
+  "skip": [],
+  "notes": "Usual weekly slot. Specials can move it. 8pm ET Wednesdays. Some weeks run 3 hours with Collision attached. UK: MyAEW live; Dynamite and Collision also on ITV4/ITVX on delay."
+ },
+ {
+  "uid": "collision-20270102",
+  "feed": "collision",
+  "title": "AEW Collision: New Year's Smash",
+  "start": "2027-01-02T20:00",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "location": "Gateway Center Arena, College Park, GA",
+  "notes": "UK: MyAEW live; Dynamite and Collision also on ITV4/ITVX on delay."
+ },
+ {
+  "uid": "collision-weekly",
+  "feed": "collision",
+  "title": "AEW Collision",
+  "start": "2027-01-09T20:00",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "weekly": true,
+  "skip": [],
+  "notes": "Usual weekly slot. Specials can move it. 8pm ET Saturdays. Often moves or shortens around PPVs. UK: MyAEW live; Dynamite and Collision also on ITV4/ITVX on delay."
+ },
+ {
+  "uid": "impact-weekly",
+  "feed": "impact",
+  "title": "TNA Impact",
+  "start": "2026-12-31T21:00",
+  "tz": "America/New_York",
+  "hours": 2.0,
+  "weekly": true,
+  "skip": [
+   "2027-02-04"
+  ],
+  "notes": "Usual weekly slot. Specials can move it. 9pm ET Thursdays. UK: TNA+."
+ },
+ {
+  "uid": "genesis-2027",
+  "feed": "tna-ppvs",
+  "title": "TNA Genesis",
+  "start": "2027-02-04T20:00",
+  "tz": "America/New_York",
+  "hours": 3.0,
+  "location": "Curtis Culwell Center, Garland, TX",
+  "notes": "Replaces Impact this week. First hour on TNA+, last two also on AMC in the US. UK: TNA+."
+ },
+ {
+  "uid": "royal-rumble-2027",
+  "feed": "wwe-ples",
+  "title": "WWE Royal Rumble",
+  "start": "2027-02-06T18:00",
+  "tz": "America/New_York",
+  "hours": 4.0,
+  "location": "State Farm Stadium, Glendale, AZ",
+  "notes": "6pm ET. End time approximate. UK: Netflix, live."
+ },
+ {
+  "uid": "dynasty-2027",
+  "feed": "aew-ppvs",
+  "title": "AEW Dynasty",
+  "start": "2027-02-07T17:00",
+  "tz": "Europe/London",
+  "hours": 4.0,
+  "location": "M&S Bank Arena, Liverpool",
+  "notes": "5pm GMT is AEW's listed event time. Ticket sites show 6:30pm or 8pm, so recheck nearer the date. UK: MyAEW."
+ },
+ {
+  "uid": "grand-slam-london-2027",
+  "feed": "aew-ppvs",
+  "title": "AEW Grand Slam: London (at The O2)",
+  "start": "2027-02-10T17:00",
+  "tz": "Europe/London",
+  "hours": 4.0,
+  "location": "The O2, London",
+  "notes": "Dynamite and Collision. 5pm GMT is AEW's listed arena time. The usual Dynamite slot is left in too, as UK broadcast timing isn't confirmed."
+ },
+ {
+  "uid": "elimination-chamber-2027",
+  "feed": "wwe-ples",
+  "title": "WWE Elimination Chamber (time TBC)",
+  "date": "2027-02-27",
+  "location": "Prudential Center, Newark, NJ",
+  "notes": "UK: Netflix, live. Start time not announced yet, so this is an all-day entry on the US date."
+ },
+ {
+  "uid": "snme-20270306",
+  "feed": "wwe-ples",
+  "title": "WWE Saturday Night's Main Event (time TBC)",
+  "date": "2027-03-06",
+  "location": "Kia Center, Orlando, FL",
+  "notes": "UK broadcaster to be confirmed. Start time not announced yet, so this is an all-day entry on the US date."
+ },
+ {
+  "uid": "wrestlemania-43-n1",
+  "feed": "wwe-ples",
+  "title": "WWE WrestleMania 43: Night 1",
+  "start": "2027-04-10T17:00",
+  "tz": "America/New_York",
+  "hours": 4.0,
+  "location": "Riyadh, Saudi Arabia",
+  "notes": "5pm ET. End time approximate. UK: Netflix, live."
+ },
+ {
+  "uid": "wrestlemania-43-n2",
+  "feed": "wwe-ples",
+  "title": "WWE WrestleMania 43: Night 2",
+  "start": "2027-04-11T17:00",
+  "tz": "America/New_York",
+  "hours": 4.0,
+  "location": "Riyadh, Saudi Arabia",
+  "notes": "5pm ET. End time approximate. UK: Netflix, live."
+ },
+ {
+  "uid": "revolution-2027",
+  "feed": "aew-ppvs",
+  "title": "AEW Revolution (time TBC)",
+  "date": "2027-04-10",
+  "location": "SoFi Stadium, Inglewood, CA",
+  "notes": "UK: MyAEW. Start time not announced yet, so this is an all-day entry on the US date."
+ },
+ {
+  "uid": "mexico-city-20270612",
+  "feed": "wwe-ples",
+  "title": "WWE Mexico City event (name and time TBC)",
+  "date": "2027-06-12",
+  "location": "Estadio Banorte, Mexico City",
+  "notes": "Expected to feature Rey Mysterio's retirement match. Start time not announced yet, so this is an all-day entry on the US date."
+ }
+]

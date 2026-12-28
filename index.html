@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wrestling calendar feeds</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f1ea;--ink:#191714;--mut:#645e55;--line:#cfc8bb;--acc:#a8201a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#171513;--ink:#f2eee6;--mut:#aaa296;--line:#3b3731;--acc:#ff8a7d;--on:#171513}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:2.5rem 1rem 4rem}h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1;margin:0 0 .8rem;font-weight:900;letter-spacing:-.03em}
+h2{font-size:1.1rem;margin:2.2rem 0 .3rem;padding-bottom:.4rem;border-bottom:3px solid var(--acc)}p{max-width:38rem}.mut{color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}.row>div{flex:1 1 13rem}.row small{display:block;color:var(--mut)}
+a.b,button{font:600 .9rem system-ui,sans-serif;padding:.6rem .8rem;border-radius:6px;border:1px solid var(--acc);color:var(--acc);background:none;text-decoration:none;cursor:pointer}
+a.b.m{background:var(--acc);color:var(--on)}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style></head><body><main>
+<h1>Wrestling calendar</h1>
+<p>Add the shows you follow. Each becomes its own calendar, so your calendar app gives it a checkbox to turn it on or off.</p>
+<p class="mut">Times shown are the usual UK start. Your calendar shows every event in your own time zone.</p>
+<div id="l"></div>
+<h2>Everything in one</h2><p class="mut">One subscription, with no separate checkboxes. Don't combine it with the feeds above, or events will appear twice.</p><div id="e"></div>
+<p id="s" role="status" class="mut"></p>
+</main><script>
+const G=[["WWE and NXT",[["raw","Raw","Tuesday 1am"],["smackdown","SmackDown","Saturday 1am"],["nxt","NXT","Wednesday 1am"],["wwe-ples","WWE and NXT PLEs","Royal Rumble, WrestleMania and more"]]],
+["AEW",[["dynamite","Dynamite","Thursday 1am"],["collision","Collision","Sunday 1am"],["aew-ppvs","AEW PPVs and specials","Dynasty, Revolution and more"]]],
+["TNA",[["impact","Impact","Friday 2am"],["tna-ppvs","TNA PPVs and specials","Genesis and more"]]]];
+function row([id,n,t]){const u=new URL("feeds/"+id+".ics",location.href).href,w=u.replace(/^https?/,"webcal");
+return `<div class="row"><div><strong>${n}</strong><small>${t}</small></div><a class="b m" target="_blank" rel="noopener" aria-label="Add ${n} to Google Calendar" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(w)}">Google</a><a class="b" aria-label="Add ${n} to Apple Calendar or Outlook" href="${w}">Apple / Outlook</a><button data-u="${u}" aria-label="Copy link for ${n}">Copy link</button></div>`}
+l.innerHTML=G.map(([h,r])=>`<h2>${h}</h2>`+r.map(row).join("")).join("");e.innerHTML=row(["everything","All shows and events","Every feed combined"]);
+document.addEventListener("click",async v=>{const b=v.target.closest("button");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.u);s.textContent="Link copied.";b.textContent="Copied"}catch{s.textContent=b.dataset.u}});
+</script></body></html>
